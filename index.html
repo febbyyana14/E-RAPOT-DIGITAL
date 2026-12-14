@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="id" data-theme="light">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#641E32">
+  <title>Rapor Digital SD — Sistem Informasi Penilaian &amp; Rapor</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@500;600;700;800&display=swap">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <!-- Root SPA: menampung Login, Public QR Verify, atau Shell Dashboard -->
+  <div id="appRoot"></div>
+
+  <!-- Modal & Drawer Global -->
+  <div id="modalRoot" class="modal-backdrop" hidden></div>
+  <div id="drawerRoot" class="drawer-backdrop" hidden></div>
+
+  <!-- Toast Notification Stack -->
+  <div id="toastStack" class="toast-stack" aria-live="polite"></div>
+
+  <!-- Scripts Modular (Zero Secret di Frontend) -->
+  <script src="js/config.js"></script>
+  <script src="js/api.js"></script>
+  <script src="js/charts.js"></script>
+  <script src="js/views_core.js"></script>
+  <script src="js/views_master.js"></script>
+  <script src="js/views_nilai.js"></script>
+  <script src="js/views_rapor.js"></script>
+  <script src="js/views_sistem.js"></script>
+  <script>
+    document.addEventListener('DOMContentLoaded', function () {
+      if (window.App && typeof window.App.init === 'function') {
+        window.App.init();
+      }
+    });
+  </script>
+</body>
+</html>
